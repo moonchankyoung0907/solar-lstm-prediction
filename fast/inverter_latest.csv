@@ -1,5 +1,4 @@
 datetime,grid_voltage_v,pv1_current_a,pv2_current_a,pv3_current_a,pv4_voltage_v,pv4_current_a,cumulative_energy_kwh,comm_status,active_power_kw,input_power_kw
-2026-12-20 15:12:38,220,3.9,0,0,0,0,3150,OK,1.1,1
 2026-12-20 15:17:38,220,3.6,0,0,0,0,3150,OK,1.1,1
 2026-12-20 15:22:38,220,3.5,0,0,0,0,3150,OK,1,1
 2026-12-20 15:27:38,220,3.1,0,0,0,0,3150,OK,0.9,0.9
@@ -23,3 +22,4 @@ datetime,grid_voltage_v,pv1_current_a,pv2_current_a,pv3_current_a,pv4_voltage_v,
 2026-12-20 16:57:38,220,0.3,0,0,0,0,3151,OK,0.2,0
 2026-12-20 17:02:38,220,0.2,0,0,0,0,3151,OK,0.1,0
 2026-12-20 17:07:38,220,0.1,0,0,0,0,3151,OK,0.1,0
+2026-12-20 17:12:38,220,0.1,0,0,0,0,3151,OK,0.1,0
